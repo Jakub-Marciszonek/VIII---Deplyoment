@@ -1,7 +1,7 @@
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
-import { isNumber, inRange } from '../AT00CK37-3004/src/validation/numberValidationUtils.js';
-import { isEmptyString } from '../AT00CK37-3004/src/validation/stringValidationUtils.js';
+import { isNumber, inRange } from '../src/validation/numberValidationUtils.js';
+import { isEmptyString } from '../src/validation/stringValidationUtils.js';
 
 describe('isNumber', () => {
   test('returns true for integers', () => {

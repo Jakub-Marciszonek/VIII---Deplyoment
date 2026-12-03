@@ -1,6 +1,6 @@
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
-import { sum, average, max } from '../AT00CK37-3004/src/math/statisticsUtils.js';
+import { sum, average, max } from '../src/math/statisticsUtils.js';
 
 const closeTo = (actual, expected, eps = 1e-9) =>
   assert.ok(Math.abs(actual - expected) < eps, `expected ${actual} to be close to ${expected}`);

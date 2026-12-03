@@ -1,7 +1,7 @@
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
-import { divide } from '../AT00CK37-3004/src/math/basicMathUtils.js';
-import { roundTo } from '../AT00CK37-3004/src/math/roundingUtils.js';
+import { divide } from '../src/math/basicMathUtils.js';
+import { roundTo } from '../src/math/roundingUtils.js';
 
 describe('divide', () => {
   test('divides evenly', () => {
